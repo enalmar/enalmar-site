@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>en·al·mar</title>
+<meta name="description" content="A small independent studio making apps for iPhone, iPad, Apple Watch and Mac.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3E@media(prefers-color-scheme:dark){circle{fill:%23fff}}%3C/style%3E%3Ccircle cx='9' cy='16' r='5'/%3E%3Ccircle cx='23' cy='16' r='5'/%3E%3C/svg%3E">
+<style>
+:root{--paper:#fff;--ink:#000;--mute:#666a73;--rule:#e4e5e9;--pad:clamp(20px,5vw,72px)}
+@media (prefers-color-scheme:dark){:root{--paper:#000;--ink:#fff;--mute:#9a9ea8;--rule:#22242a;}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+svg{display:block;fill:currentColor} .dot{fill:currentColor} .ltr{fill:none;stroke:currentColor;stroke-width:22;stroke-linejoin:round}
+
+.bar{position:fixed;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:18px var(--pad);background:var(--paper);border-bottom:1px solid var(--rule);z-index:2;transition:transform .25s,visibility .25s}
+.bar svg{height:22px} .bar a:last-child{font-size:15px}
+.bar.off{transform:translateY(-100%);visibility:hidden}
+
+header{min-height:100svh;display:grid;grid-template-rows:1fr auto 1fr;padding:var(--pad)}
+h1{grid-row:2} .hero{width:100%;height:auto;overflow:visible}
+.foot{grid-row:3;align-self:end;display:flex;justify-content:space-between;gap:24px;align-items:end}
+.foot p{max-width:26ch;font-size:clamp(17px,1.6vw,22px);line-height:1.35}
+.foot a{border-bottom:1px solid currentColor;white-space:nowrap}
+
+.hero .ltr{animation:rise .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*55ms)}
+.hero .dot{transform-box:fill-box;transform-origin:center;animation:pop .45s .75s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+
+main{padding:96px var(--pad) 40px}
+section{display:grid;grid-template-columns:minmax(120px,1fr) 4fr;gap:24px;border-top:1px solid var(--ink);padding:20px 0 72px}
+h2{font-size:15px;font-weight:500}
+ul{list-style:none} li+li{border-top:1px solid var(--rule)}
+li a{display:grid;grid-template-columns:64px 1fr auto;column-gap:24px;padding:24px 0;align-items:start}
+li:first-child a{padding-top:0}
+img{grid-row:1/4;border-radius:22.5%}
+.name{font-size:clamp(26px,3.4vw,46px);font-weight:500;letter-spacing:-.02em;line-height:1.1;grid-column:2}
+.line{grid-column:2;margin-top:6px} .on{grid-column:2;color:var(--mute);font-size:14px}
+.url{grid-column:3;grid-row:1;color:var(--mute);font-size:15px;align-self:center}
+li a:hover .name,li a:hover .url{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;color:var(--ink)}
+
+footer{padding:0 var(--pad) 32px;color:var(--mute);font-size:14px}
+@media (max-width:760px){
+ section{grid-template-columns:1fr}
+ li a{grid-template-columns:48px 1fr;column-gap:16px} img{width:48px;height:48px;grid-row:1/5}
+ .url{grid-column:2;grid-row:auto;margin-top:6px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav class="bar off"><a href="#top"><svg class="mini" viewBox="-4 -49 828 162" role="img" aria-label="en·al·mar"><g transform="translate(0 0)"><path class="ltr" style="--i:0" d="M11 50H85A37 39 0 0 0 11 50A37 39 0 0 0 48 89H96"/></g><g transform="translate(110 0)"><path class="ltr" style="--i:1" d="M11 100V46A35 35 0 0 1 81 46V100"/></g><circle class="dot" cx="234" cy="50" r="12"/><g transform="translate(266 0)"><path class="ltr" style="--i:2" d="M85 0V100M85 11H48A37 39 0 0 0 48 89H85"/></g><g transform="translate(376 0)"><path class="ltr" style="--i:3" d="M11 -45V71Q11 89 29 89H54"/></g><circle class="dot" cx="462" cy="50" r="12"/><g transform="translate(494 0)"><path class="ltr" style="--i:4" d="M11 40.5V100M11 40.5A29.5 29.5 0 0 1 70 40.5V100M70 40.5A29.5 29.5 0 0 1 129 40.5V100"/></g><g transform="translate(648 0)"><path class="ltr" style="--i:5" d="M85 0V100M85 11H48A37 39 0 0 0 48 89H85"/></g><g transform="translate(758 0)"><path class="ltr" style="--i:6" d="M11 100V50A40 39 0 0 1 62 11"/></g></svg></a><a href="#work">Work</a></nav>
+<header id="top">
+<h1><svg class="hero" viewBox="-4 -49 828 162" role="img" aria-label="en·al·mar"><g transform="translate(0 0)"><path class="ltr" style="--i:0" d="M11 50H85A37 39 0 0 0 11 50A37 39 0 0 0 48 89H96"/></g><g transform="translate(110 0)"><path class="ltr" style="--i:1" d="M11 100V46A35 35 0 0 1 81 46V100"/></g><circle class="dot" cx="234" cy="50" r="12"/><g transform="translate(266 0)"><path class="ltr" style="--i:2" d="M85 0V100M85 11H48A37 39 0 0 0 48 89H85"/></g><g transform="translate(376 0)"><path class="ltr" style="--i:3" d="M11 -45V71Q11 89 29 89H54"/></g><circle class="dot" cx="462" cy="50" r="12"/><g transform="translate(494 0)"><path class="ltr" style="--i:4" d="M11 40.5V100M11 40.5A29.5 29.5 0 0 1 70 40.5V100M70 40.5A29.5 29.5 0 0 1 129 40.5V100"/></g><g transform="translate(648 0)"><path class="ltr" style="--i:5" d="M85 0V100M85 11H48A37 39 0 0 0 48 89H85"/></g><g transform="translate(758 0)"><path class="ltr" style="--i:6" d="M11 100V50A40 39 0 0 1 62 11"/></g></svg></h1>
+<div class="foot"><p>A small independent studio making apps for iPhone, iPad, Apple Watch and Mac.</p><a href="#work">See the work</a></div>
+</header>
+<main id="work"><section><h2>Training</h2><ul><li><a href="https://ridgeway.enalmar.uk">
+<img src="icons/ridgeway.png" alt="" width="64" height="64">
+<span class="name">Ridgeway</span><span class="line">Offline maps and navigation for trail runners and hikers.</span><span class="on">iPhone, iPad, Apple Watch</span>
+<span class="url">ridgeway.enalmar.uk</span></a></li><li><a href="https://gradial.enalmar.uk">
+<img src="icons/gradial.png" alt="" width="64" height="64">
+<span class="name">Gradial</span><span class="line">A running plan, coached by the AI you already use.</span><span class="on">iPhone, Apple Watch</span>
+<span class="url">gradial.enalmar.uk</span></a></li><li><a href="https://trackload.enalmar.uk">
+<img src="icons/trackload.png" alt="" width="64" height="64">
+<span class="name">Trackload</span><span class="line">Strength programs your AI writes and you lift.</span><span class="on">iPhone</span>
+<span class="url">trackload.enalmar.uk</span></a></li><li><a href="https://artofcycling.enalmar.uk">
+<img src="icons/artofcycling.png" alt="" width="64" height="64">
+<span class="name">Art of Cycling</span><span class="line">A cosy cycling game for your smart trainer, or your thumbs.</span><span class="on">iPhone, iPad</span>
+<span class="url">artofcycling.enalmar.uk</span></a></li></ul></section><section><h2>Your data</h2><ul><li><a href="https://hit.enalmar.uk">
+<img src="icons/hit.png" alt="" width="64" height="64">
+<span class="name">Health Import Tool</span><span class="line">Bring your Garmin and Google history into Apple Health.</span><span class="on">iPhone</span>
+<span class="url">hit.enalmar.uk</span></a></li><li><a href="https://het.enalmar.uk">
+<img src="icons/het.png" alt="" width="64" height="64">
+<span class="name">Health Export Tool</span><span class="line">Everything in Apple Health, in one zip.</span><span class="on">iPhone</span>
+<span class="url">het.enalmar.uk</span></a></li></ul></section><section><h2>Desk</h2><ul><li><a href="https://batonapp.uk">
+<img src="icons/baton.png" alt="" width="64" height="64">
+<span class="name">Baton</span><span class="line">Move your keyboard, mouse and trackpad between Macs.</span><span class="on">Mac</span>
+<span class="url">batonapp.uk</span></a></li></ul></section></main>
+<footer>© 2026 en·al·mar</footer>
+<script>
+new IntersectionObserver(([e])=>document.querySelector('.bar').classList.toggle('off',e.isIntersecting),{rootMargin:'-80px 0px 0px'}).observe(document.querySelector('h1'));
+</script>
+</body>
+</html>
