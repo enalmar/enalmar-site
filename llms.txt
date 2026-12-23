@@ -1,0 +1,16 @@
+# en·al·mar
+
+> Seven independent apps for iPhone, iPad, Apple Watch and Mac, made in the UK by one person. None needs a subscription. Support: support@enalmar.uk
+
+## Health data
+- [Health Import Tool (HIT)](https://hit.enalmar.uk/): iPhone app that imports Garmin, Google Fit, Google Health and Strava export archives, and FIT, GPX or TCX files, into Apple Health. From Garmin and Google it brings all-day data (sleep, heart rate, steps, weight) as well as workouts, without adding duplicates. iOS 18 or later. First 25 workouts and 100 days of health data free, then one £4.99 purchase.
+- [Health Export Tool (HET)](https://het.enalmar.uk/): iPhone app that exports Apple Health to one zip: every workout as a FIT file, everything else as CSV. Works offline, no account. iOS 18 or later. Newest 25 workouts and 100 days free, then one £4.99 purchase.
+
+## Training
+- [Gradial](https://gradial.enalmar.uk/): running plans for 5K to marathon, pregnancy and postnatal return, sent to Apple's Workout app on Apple Watch. Claude, ChatGPT or any AI can coach from the plan, and the runner approves every change. iOS 26 or macOS 26. Free; Gradial Pro is one £7.99 purchase.
+- [Trackload](https://trackload.enalmar.uk/): strength training tracker for iPhone where Claude, ChatGPT or Gemini writes and adjusts the program, and the app works out every next weight. iOS 18 or later. Free with five AI changes; one purchase for unlimited.
+- [Ridgeway](https://ridgeway.enalmar.uk/): offline topographic maps and navigation for hiking and trail running on iPhone, iPad and Apple Watch, with GPX import, turn alerts and off-route alerts. Maps are stored on the watch, so it works without the phone. iOS 26 and watchOS 26. Navigation is free; Ridgeway Plus is an optional one-time purchase.
+- [Art of Cycling](https://artofcycling.enalmar.uk/): open-world cycling game for iPhone and iPad. Chill Cruise is played by touch, gamepad or keyboard; Power Ride uses your own bike on a Bluetooth smart trainer, with workouts set to your FTP. iOS 18 or later. Free to try, then one-time purchases.
+
+## Mac
+- [Baton](https://baton.enalmar.uk/): menu bar app that moves a Magic Keyboard, Magic Mouse or Magic Trackpad between Macs in one click, over the local network, with no cable or re-pairing. macOS 14 or later. 14-day trial, then $9 once for up to five Macs.
